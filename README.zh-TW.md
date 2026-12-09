@@ -14,7 +14,7 @@
 - 版面名稱是 `minimalistic-usage`（標題「Minimalistic Usage」），可以和 minimalistic 同時安裝。
 - mod 和主題都是 minimalistic 的，沒有修改。
 
-適合搭配 [herdr-dev-team](https://github.com/a23444452/herdr-dev-team) 使用：一個側欄區塊，依角色列出你的 coding agent，顯示它們所在的 space 和狀態。
+適合搭配 [herdr-dev-team](https://github.com/a23444452/herdr-dev-team) 使用：一個側欄區塊，依角色列出你的 coding agent（例如用 `claude-lead`、`agy-analyst` 這類別名啟動的 agent），顯示它們所在的 space 和狀態。
 
 也可以搭配 [herdr-agent-tokens](https://github.com/a23444452/herdr-agent-tokens)：在 Agent Usage 下方加一個區塊，顯示 Grok 和 Kimi 的 token 用量（今天、7 天、30 天）。
 

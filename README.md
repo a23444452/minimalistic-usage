@@ -14,7 +14,7 @@ English | [繁體中文](README.zh-TW.md)
 - The layout is named `minimalistic-usage` (title "Minimalistic Usage"), so it installs beside minimalistic.
 - Mods and theme are minimalistic's, unchanged.
 
-Pairs well with [herdr-dev-team](https://github.com/a23444452/herdr-dev-team): a sidebar block listing your coding agents by role, with their space and status.
+Pairs well with [herdr-dev-team](https://github.com/a23444452/herdr-dev-team): a sidebar block listing your coding agents by role (started with aliases such as `claude-lead` or `agy-analyst`), with their space and status.
 
 Also pairs with [herdr-agent-tokens](https://github.com/a23444452/herdr-agent-tokens): Grok and Kimi token usage (today, 7 and 30 days) in a block under Agent Usage.
 
