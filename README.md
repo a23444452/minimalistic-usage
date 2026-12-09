@@ -12,6 +12,8 @@
 - The layout is named `minimalistic-usage` (title "Minimalistic Usage"), so it installs beside minimalistic.
 - Mods and theme are minimalistic's, unchanged.
 
+Pairs well with [herdr-dev-team](https://github.com/a23444452/herdr-dev-team): a sidebar block listing your coding agents by role, with their space and status.
+
 ## Install
 
 1. Agent Usage, from [herdr-powertools](https://github.com/stefanoginella/herdr-powertools/tree/main/packages/agent-usage): copy `packages/agent-usage/mods/agent-usage/` to `~/.config/herdr-app/mods/` and merge its `keys.json` (`cmd-shift-u`) into yours. Read its README first: it runs `node` (and `docker` when present) to read Claude Code and Codex session files, also on your other Herdr machines, and makes no network requests.
