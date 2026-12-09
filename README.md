@@ -40,4 +40,4 @@
 
 [Apache-2.0](LICENSE), like minimalistic, 0oz design and Herdr. Copyright of the original look, theme and `oz-*` mods: 0OZ; of Herdr's mods: the Herdr authors; of minimalistic's changes and SDD-Focused: José Gutiérrez; of the Agent Usage block in `layouts/minimalistic-usage.json`: a23444452. Agent Usage itself is not included: it belongs to its authors under its own Apache-2.0 license.
 
-Changed in this fork (a23444452, 2026-12-09): `layouts/minimalistic.json` renamed to `layouts/minimalistic-usage.json`, with a root `title` and the `agent-usage` block added; `README.md` and `RECIPE.md` updated to match. All other files are minimalistic's, unchanged.
+Changed in this fork (a23444452, 2026-12-09): `layouts/minimalistic.json` renamed to `layouts/minimalistic-usage.json`, with a root `title` and the `agent-usage` block added; `README.md`, `RECIPE.md` and `preview.png` updated to match. All other files are minimalistic's, unchanged.
