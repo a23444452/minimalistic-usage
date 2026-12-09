@@ -16,6 +16,8 @@
 
 適合搭配 [herdr-dev-team](https://github.com/a23444452/herdr-dev-team) 使用：一個側欄區塊，依角色列出你的 coding agent，顯示它們所在的 space 和狀態。
 
+也可以搭配 [herdr-agent-tokens](https://github.com/a23444452/herdr-agent-tokens)：在 Agent Usage 下方加一個區塊，顯示 Grok 和 Kimi 的 token 用量（今天、7 天、30 天）。
+
 ## 安裝
 
 1. 從 [herdr-powertools](https://github.com/stefanoginella/herdr-powertools/tree/main/packages/agent-usage) 安裝 Agent Usage：把 `packages/agent-usage/mods/agent-usage/` 複製到 `~/.config/herdr-app/mods/`，並把它的 `keys.json`（`cmd-shift-u`）合併進你自己的 `keys.json`。請先讀它的 README：它會執行 `node`（有 `docker` 時也會用）來讀取 Claude Code 和 Codex 的 session 檔，也會在你其他的 Herdr 機器上執行；它不連網。

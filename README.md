@@ -16,6 +16,8 @@ English | [繁體中文](README.zh-TW.md)
 
 Pairs well with [herdr-dev-team](https://github.com/a23444452/herdr-dev-team): a sidebar block listing your coding agents by role, with their space and status.
 
+Also pairs with [herdr-agent-tokens](https://github.com/a23444452/herdr-agent-tokens): Grok and Kimi token usage (today, 7 and 30 days) in a block under Agent Usage.
+
 ## Install
 
 1. Agent Usage, from [herdr-powertools](https://github.com/stefanoginella/herdr-powertools/tree/main/packages/agent-usage): copy `packages/agent-usage/mods/agent-usage/` to `~/.config/herdr-app/mods/` and merge its `keys.json` (`cmd-shift-u`) into yours. Read its README first: it runs `node` (and `docker` when present) to read Claude Code and Codex session files, also on your other Herdr machines, and makes no network requests.
