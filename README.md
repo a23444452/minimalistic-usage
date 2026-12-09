@@ -1,5 +1,7 @@
 # minimalistic-usage
 
+English | [繁體中文](README.zh-TW.md)
+
 [minimalistic](https://github.com/josedugu/minimalistic) for [Herdr](https://herdr.dev), with your Claude Code and Codex weekly limits always in view: an [Agent Usage](https://github.com/stefanoginella/herdr-powertools/tree/main/packages/agent-usage) widget sits at the bottom of the right panel, under Files, Changes and Specs.
 
 **Based on [minimalistic](https://github.com/josedugu/minimalistic) by José Gutiérrez** (Apache-2.0), itself based on [0oz design](https://github.com/0OZ/0oz-design) by 0OZ, whose mods are derived from the ones shipped with Herdr. Everything else here is theirs.
@@ -42,4 +44,4 @@ Pairs well with [herdr-dev-team](https://github.com/a23444452/herdr-dev-team): a
 
 [Apache-2.0](LICENSE), like minimalistic, 0oz design and Herdr. Copyright of the original look, theme and `oz-*` mods: 0OZ; of Herdr's mods: the Herdr authors; of minimalistic's changes and SDD-Focused: José Gutiérrez; of the Agent Usage block in `layouts/minimalistic-usage.json`: a23444452. Agent Usage itself is not included: it belongs to its authors under its own Apache-2.0 license.
 
-Changed in this fork (a23444452, 2026-12-09): `layouts/minimalistic.json` renamed to `layouts/minimalistic-usage.json`, with a root `title` and the `agent-usage` block added; `README.md`, `RECIPE.md` and `preview.png` updated to match. All other files are minimalistic's, unchanged.
+Changed in this fork (a23444452, 2026-12-09): `layouts/minimalistic.json` renamed to `layouts/minimalistic-usage.json`, with a root `title` and the `agent-usage` block added; `README.md`, `RECIPE.md` and `preview.png` updated to match; `README.zh-TW.md` (Traditional Chinese) added. All other files are minimalistic's, unchanged.
