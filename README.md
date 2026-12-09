@@ -16,7 +16,7 @@ English | [繁體中文](README.zh-TW.md)
 
 Pairs well with [herdr-dev-team](https://github.com/a23444452/herdr-dev-team): a sidebar block listing your coding agents by role (started with aliases such as `claude-lead` or `agy-analyst`), with their space and status.
 
-Also pairs with [herdr-agent-tokens](https://github.com/a23444452/herdr-agent-tokens): Grok and Kimi token usage (today, 7 and 30 days) in a block under Agent Usage.
+Also pairs with [herdr-agent-tokens](https://github.com/a23444452/herdr-agent-tokens): Grok, Kimi and Antigravity token usage (today, 7 and 30 days) in a block under Agent Usage.
 
 ## Install
 
